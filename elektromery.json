@@ -83,6 +83,10 @@
     {
       "id": "GCR_6",
       "nazev": "Hlavní elektroměr"
-    }       
+    },
+    { 
+      "id": "GCR_3", 
+      "nazev": "Spotřeba turbína" 
+    }
   ]
 }
